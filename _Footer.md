@@ -1,0 +1,2 @@
+[UBDCC-DASHBOARD](https://github.com/oliver-zehentleitner/ubdcc-dashboard) and all other tools of the [UNICORN Binance Suite](https://github.com/oliver-zehentleitner/unicorn-binance-suite) are open source projects which welcomes contributions which can be anything from simple documentation fixes and reporting dead links to new features. To contribute follow 
+[this guide](https://github.com/oliver-zehentleitner/ubdcc-dashboard/blob/master/CONTRIBUTING.md).
